@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>סנייק</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-wrap">
+    <h1>🐍 סנייק</h1>
+
+    <div class="hud">
+      <div class="stat">ניקוד: <span id="score">0</span></div>
+      <div class="stat">שיא: <span id="highScore">0</span></div>
+    </div>
+
+    <div class="board-wrap">
+      <canvas id="board" width="400" height="400"></canvas>
+      <div id="overlay" class="overlay">
+        <div class="overlay-content">
+          <h2 id="overlayTitle">סנייק</h2>
+          <p id="overlayText">לחצו על מקש חץ כדי להתחיל</p>
+          <button id="startBtn">התחל משחק</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls-hint">שליטה: מקשי חצים / WASD, רווח = השהיה</div>
+
+    <div class="touch-controls" id="touchControls">
+      <button class="tc-btn tc-up" data-dir="up" aria-label="למעלה">▲</button>
+      <div class="tc-row">
+        <button class="tc-btn tc-left" data-dir="left" aria-label="שמאלה">◀</button>
+        <button class="tc-btn tc-down" data-dir="down" aria-label="למטה">▼</button>
+        <button class="tc-btn tc-right" data-dir="right" aria-label="ימינה">▶</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
